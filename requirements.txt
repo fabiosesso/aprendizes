@@ -1,0 +1,6 @@
+Flask
+Flask-Login
+python-dotenv
+google-auth-oauthlib
+pandas
+requests
